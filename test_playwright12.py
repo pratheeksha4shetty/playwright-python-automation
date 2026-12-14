@@ -18,14 +18,13 @@ with sync_playwright() as p:
 
 
 
-#selenium
+#selenium(#Links)
 import time 
 from selenium import webdriver
 driver=webdriver.Chrome()
 driver.get("https://testautomationpractice.blogspot.com/")
 driver.maximize_window()
 time.sleep(2)
-
 links=driver.find_elements("tag name",'a')
 print(len(links))
 time.sleep(2)
@@ -37,7 +36,6 @@ driver=webdriver.Chrome()
 driver.get("https://testautomationpractice.blogspot.com/")
 driver.maximize_window()
 time.sleep(2)
-
 images=driver.find_elements("tag name",'img')
 print(len(images))
 time.sleep(2)
@@ -45,27 +43,22 @@ time.sleep(2)
 # buttons
 import time
 from selenium import webdriver
-
 driver = webdriver.Chrome()
 driver.get("https://testautomationpractice.blogspot.com/")
 driver.maximize_window()
 time.sleep(2)
-
 buttons = driver.find_elements("tag name", "button")
 print("Total buttons:", len(buttons))
 time.sleep(3)
 driver.quit()
 
-
 # frames
 import time
 from selenium import webdriver
-
 driver = webdriver.Chrome()
 driver.get("https://testautomationpractice.blogspot.com/")
 driver.maximize_window()
 time.sleep(2)
-
 frames = driver.find_elements("tag name", "iframe")
 print("Total frames:", len(frames))
 time.sleep(3)

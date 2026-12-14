@@ -44,18 +44,17 @@
 # with sync_playwright() as playwright:
 #     run(playwright)
 
-#DISABLED ELEMENTS
 
-
+# DISABLED ELEMENTS
 import time
 from selenium import webdriver
 driver=webdriver.Chrome()
 driver.get(r"https://demoapps.qspiders.com/ui?scenario=1")
 driver.maximize_window()
 time.sleep(2)
+
 driver.find_element("xpath",'//li[text()="Disabled"]').click()
 time.sleep(2)
-
 name=driver.find_element("id","name")
 driver.execute_script("arguments[0].removeAttribute('disabled');",name)
 name.send_keys('pratheeksha')

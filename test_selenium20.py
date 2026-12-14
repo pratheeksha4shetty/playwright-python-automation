@@ -26,7 +26,7 @@ month = wait.until(
         (By.XPATH, "//select[contains(@class,'ui-datepicker-month')]")
     )
 )
-Select(month).select_by_value("5")  # June (0-based)
+Select(month).select_by_value("5") 
 # Select date
 wait.until(
     EC.element_to_be_clickable(
