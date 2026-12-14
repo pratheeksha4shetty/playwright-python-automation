@@ -1,0 +1,24 @@
+{
+  "name": "python_selenium",
+  "version": "1.0.0",
+  "description": "End-to-end UI test automation scripts built with **Playwright** and **Python**, covering real-world web interactions and automation scenarios.\r ## 🚀 Topics & Scenarios Covered\r * **Form & Input Handling:** Textboxes, radio buttons, checkboxes, dropdowns, and date pickers\r * **File Operations:** Single and multiple file uploads (`set_input_files`)\r * **Mouse & Keyboard Actions:** Drag-and-drop, sliders, hover, double-click, and keyboard shortcuts\r * **Alerts & Windows:** JavaScript dialogs (Simple, Confirmation, Prompt), new tabs, and popup windows\r * **Frames & Shadow DOM:** Single iframes, nested iframes, dynamic payment frames, and Shadow Root piercing\r * **Web Tables & Link Validation:** Static/dynamic tables, pagination filtering, and element/link counting\r ## 🛠️ Tech Stack\r * **Language:** Python\r * **Automation Framework:** Playwright (`playwright.sync_api`) & Pytest\r * **Tools:** VS Code, Git & GitHub\r ## ⚙️ How to Run Locally\r 1. **Clone the repository:**\r    ```bash\r    git clone https://github.com/pratheeksha4shetty/playwright-python-automation.git\r    cd playwright-python-automation\r    ```\r 2. **Install dependencies & browsers:**\r    python -m pip install playwright pytest pytest-playwright\r    python -m playwright install\r 3. **Run any script:**\r    python test_playwright1.py\r - Practicing Git branches and Pull Requests",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pratheeksha4shetty/playwright-python-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/pratheeksha4shetty/playwright-python-automation/issues"
+  },
+  "homepage": "https://github.com/pratheeksha4shetty/playwright-python-automation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}
