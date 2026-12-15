@@ -60,3 +60,18 @@ def test_delete_user():
     response = requests.delete(url)
 
     assert response.status_code == 204
+def test_patch_user():
+
+    url = "https://reqres.in/api/users/2"
+
+    payload = {
+        "job": "Senior QA Engineer"
+    }
+
+    response = requests.patch(url, json=payload)
+
+    assert response.status_code == 200
+
+    data = response.json()
+
+    assert data["job"] == "Senior QA Engineer"
