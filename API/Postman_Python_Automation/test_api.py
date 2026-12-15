@@ -60,6 +60,9 @@ def test_delete_user():
     response = requests.delete(url)
 
     assert response.status_code == 204
+
+
+
 def test_patch_user():
 
     url = "https://reqres.in/api/users/2"
